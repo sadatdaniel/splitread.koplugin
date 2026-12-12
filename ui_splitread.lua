@@ -18,6 +18,9 @@ local LANGUAGES = {
     { code = "ar",   name = "Arabic" },
     { code = "tr",   name = "Turkish" },
     { code = "ko",   name = "Korean" },
+    { code = "bs",   name = "Bosnian" },
+    { code = "hr",   name = "Croatian" },
+    { code = "sr",   name = "Serbian" },
 }
 
 local FONT_SIZES = {10, 12, 14, 16, 18, 20, 22}
